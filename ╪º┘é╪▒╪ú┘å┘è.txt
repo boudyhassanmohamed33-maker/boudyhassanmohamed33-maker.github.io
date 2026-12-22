@@ -1,0 +1,15 @@
+موقعك الجديد - إزاي ترفعه مكان القديم
+
+1. ادخل الريبو boudyhassanmohamed33-maker.github.io على GitHub
+2. Add file > Upload files واسحب كل اللي جوه الفولدر ده (index.html و style.css و app.js و data.js و Abdullah_Hassan_CV.pdf وفولدر images)
+   الملفات اللي بنفس الاسم هتتبدل لوحدها
+3. Commit directly to the main branch  وبعد دقيقة الموقع يتحدث
+
+إضافة صور تدريب:
+- ارفع الصور في images/training (اسم إنجليزي من غير مسافات، مثلا philips-1.jpg)
+- افتح data.js > القلم (Edit) > جوه التدريب اكتب:
+  photos: [ { src: "images/training/philips-1.jpg", caption: "جنب جهاز MRI مع المهندس المسؤول" } ]
+- الشهادات: images/certificates وتكتب اسمها في photo
+- تدريب مستخبي (show: false): املا البيانات وخليه show: true
+
+أو ابعتلي الصور والتفاصيل وأنا أبعتلك data.js جاهز.
