@@ -28,7 +28,7 @@ window.SITE = {
   training: [
     { place: "Dar Al Fouad Hospital, Nasr City", role: "Biomedical Engineering Intern", when: "Aug 2026 · 1 month",
       points: ["Completed a one-month internship in the Biomedical Engineering Department",
-               "Worked around the hospital's Philips CT systems",
+               "Took part in replacing the X-ray tube of a Philips CT scanner",
                "Learned the water purification and sterilization system that prepares water for dialysis",
                "Received my certificate from Eng. Mohamed Helmy, Biomedical Engineering Manager"],
       tags: ["CT", "Dialysis water", "Hospital workflow"],
@@ -42,24 +42,24 @@ window.SITE = {
         { src: "images/certificates/dar-al-fouad.webp", caption: "Certificate of attendance, Aug 2026" }
       ] },
 
-    { place: "Philips CT · Tube replacement", role: "Hands-on with the service engineers", when: "Field job",
-      points: ["Took part in replacing the X-ray tube of a Philips CT scanner",
+    { place: "Philips CT · Tube replacement", role: "Hands-on at Dar Al Fouad Hospital, Nasr City", when: "Dar Al Fouad Hospital",
+      points: ["Took part in replacing the X-ray tube of the hospital's Philips CT scanner",
                "Worked alongside Eng. Ehab and Eng. Mohamed Hassan"],
       tags: ["CT", "X-ray tube", "Field service"],
       photos: [
         { src: "images/training/ct-tube-1.jpg", caption: "The opened CT gantry during the tube replacement" },
         { src: "images/training/ct-tube-3.jpg", caption: "With Eng. Ehab and Eng. Mohamed Hassan" },
-        { src: "images/training/ct-tube-2.jpg", caption: "Beside the Philips CT scanner" }
+        { src: "images/training/ct-tube-2.jpg", caption: "Beside the Philips CT scanner at Dar Al Fouad Hospital" }
       ] },
 
-    { place: "Electro Medical, Sadat City", role: "Biomedical Engineering Trainee", when: "Company training",
+    { place: "ElectroMedical, Sadat City", role: "Biomedical Engineering Trainee", when: "Jun 2026",
       points: ["Trained at the company's site in Sadat City",
                "Saw X-ray equipment up close on the workbench"],
       tags: ["X-ray", "Medical equipment industry"],
       photos: [
         { src: "images/training/em-xray-bench.jpg", caption: "At the X-ray workbench" },
-        { src: "images/training/em-team.jpg", caption: "At Electro Medical" },
-        { src: "images/training/em-office.jpg", caption: "Electro Medical, Sadat City" }
+        { src: "images/training/em-team.jpg", caption: "At ElectroMedical" },
+        { src: "images/training/em-office.jpg", caption: "ElectroMedical, Sadat City" }
       ] },
 
     { place: "High Medical Solution", role: "Biomedical Engineering Trainee", when: "Jan 2026 – Feb 2026",
