@@ -127,7 +127,7 @@ window.SITE = {
     { title: "Biomedical Engineering Internship, 144 hours", by: "Saudi German Hospital · 2024", photo: "images/certificates/saudi-german.webp" },
     { title: "Africa Health Exhibition", by: "At the Philips booth", photo: "images/honors/africa-health-philips.jpg" },
     { title: "My certificates together", by: "Every training, one table", photo: "images/honors/all-certificates.jpg" },
-    { title: "AutoCAD", by: "Misr University for Science and Technology", photo: "" },
+    { title: "AutoCAD & MATLAB", by: "Misr University for Science and Technology", photo: "" },
     { title: "C++ and Java", by: "MUST · City of Culture and Science", photo: "" }
   ],
 
@@ -152,7 +152,7 @@ window.SITE = {
 
   skills: [
     ["Biomedical", ["Medical equipment maintenance", "Preventive maintenance", "Troubleshooting", "CT", "MRI", "X-ray", "Cath lab", "Patient monitors", "ECG", "Dialysis water systems", "Medical device safety standards"]],
-    ["Tools", ["AutoCAD", "C++", "Java", "8085 microprocessor", "Word", "Excel", "PowerPoint", "Technical reporting"]],
+    ["Tools", ["AutoCAD", "MATLAB", "C++", "Java", "8085 microprocessor", "Word", "Excel", "PowerPoint", "Technical reporting"]],
     ["People", ["Teamwork", "Communication", "Problem solving", "Teaching", "Public speaking"]]
   ],
 
