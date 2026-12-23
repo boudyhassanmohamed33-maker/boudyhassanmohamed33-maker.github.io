@@ -123,7 +123,7 @@ $("acText").textContent = A.text;
 $("acLink").href = A.link;
 const floatColors = ["var(--sun)", "var(--teal)", "var(--hot)"];
 const floatPos = ["top:-14px;right:8%", "top:45%;left:-12px", "bottom:-10px;left:30%"];
-$("shots").innerHTML = A.shots.map(s => `<div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="${e(s)}" alt="BoUdy Academy website" loading="lazy"></div>`).join("")
+$("shots").innerHTML = A.shots.map(s => `<div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="${e(s)}" alt="BoUdex Academy website" loading="lazy"></div>`).join("")
   + A.floats.map((f, i) => `<span class="float" style="${floatPos[i % 3]};background:${floatColors[i % 3]};animation-delay:-${i}s">${e(f)}</span>`).join("");
 $("acStats").innerHTML = A.stats.map(([n, s, l]) => `<div class="counter"><b data-n="${n}" data-s="${e(s)}">0</b><span>${e(l)}</span></div>`).join("");
 $("acTags").innerHTML = A.tags.map(t => `<span>${e(t)}</span>`).join("");
